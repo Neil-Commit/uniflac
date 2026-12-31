@@ -1,0 +1,5 @@
+#====================[Python dependencies]============
+# Install FFmpeg and ffprobe separately. The default resampler needs libsoxr.
+mutagen==1.48.1
+# Only audits use NumPy.
+numpy>=2.2,<3
