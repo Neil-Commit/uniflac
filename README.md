@@ -1,19 +1,8 @@
-```text
-╭────────────────────────────────────────────────────────────────╮
-│                                                                │
-│  ██╗   ██╗ ███╗   ██╗ ██╗ ███████╗ ██╗       █████╗   ██████╗  │
-│  ██║   ██║ ████╗  ██║ ██║ ██╔════╝ ██║      ██╔══██╗ ██╔════╝  │
-│  ██║   ██║ ██╔██╗ ██║ ██║ █████╗   ██║      ███████║ ██║       │
-│  ██║   ██║ ██║╚██╗██║ ██║ ██╔══╝   ██║      ██╔══██║ ██║       │
-│  ╚██████╔╝ ██║ ╚████║ ██║ ██║      ███████╗ ██║  ██║ ╚██████╗  │
-│   ╚═════╝  ╚═╝  ╚═══╝ ╚═╝ ╚═╝      ╚══════╝ ╚═╝  ╚═╝  ╚═════╝  │
-│                                                                │
-╰────────────────────────────────────────────────────────────────╯
-```
-
 <div align="center">
 
-<h3>FLAC SYNC AND AUDIT TOOL<br><sub>16-bit, 44.1 kHz copies with originals left untouched</sub></h3>
+<img width="692" height="232" alt="logo (2)" src="https://github.com/user-attachments/assets/56146aa1-eb78-46f9-8e8c-7ce0c868219d" />
+
+<h2>FLAC SYNC AND AUDIT TOOL<br><sub>16-bit, 44.1 kHz copies with originals left untouched</sub></h3>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-0038A8?style=for-the-badge)
 ![Output](https://img.shields.io/badge/FLAC-16--bit_44.1_kHz-FFB300?style=for-the-badge)
@@ -48,7 +37,6 @@ python uniflac.py --src "D:\Music" --dst "E:\CD" --dry-run
 
 Run `python uniflac.py --help` for all options.
 
-> [!IMPORTANT]
 > Keep `.uniflac_state.db` beside the script so Uniflac can recognize files it created.
 
 The audit writes a shortlist of tracks worth checking to `audit.log` beside the database.
